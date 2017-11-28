@@ -1,12 +1,18 @@
 Major enhancements since the fork
 
+### February, 2017
+
 - The generated data structure can be sorted so that it is easier to compare the differences between different json structures of different versions of them. 
+
+### August, 2017
 
 - The .net framework has been upgraded from the dinosaur 3.5 to the modern 4.5.2, thanks to @sabarnett. 
 
 - A ["_save-back_" option](The-added-top-level-menus) is now available, which helps eliminating the extra steps opening and saving files. Check out [the details here](https://github.com/JsonCSharpClassGenerator/JsonCSharpClassGenerator/pull/10), thanks to @sabarnett. 
 
 - Updated the [edit window](Edit-Window-Enhancements) to provide a syntax highlighting editor with better support for editing your JSON, contributed by @sabarnett.
+
+### November, 2017
 
 - Duplicated classes are now no longer redefined each time ([#12](https://github.com/JsonCSharpClassGenerator/JsonCSharpClassGenerator/issues/12), [pull#13](https://github.com/JsonCSharpClassGenerator/JsonCSharpClassGenerator/pull/13)) -- There is now an option on the main form that allows you to de-duplicate classes. A duplicate is defined as any class that
 
